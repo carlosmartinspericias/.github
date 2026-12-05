@@ -1,0 +1,44 @@
+name: Tarefa
+description: Registrar um trabalho com requisitos e critério de pronto.
+title: "Tarefa: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Preencher sem dado sensível: nome de pessoa, processo, e-mail ou link de repositório privado.
+  - type: textarea
+    id: o-que-fazer
+    attributes:
+      label: O que fazer
+      description: Descrição da tarefa em poucas linhas.
+      placeholder: "Exemplo: atualizar o manual de publicação para apontar o repositório de modelos."
+    validations:
+      required: true
+  - type: textarea
+    id: requisitos
+    attributes:
+      label: Requisitos
+      description: Lista de condições que a entrega cumpre, um item por linha.
+      placeholder: |
+        - Sem cópia de arquivo entre repositórios.
+        - Texto em português.
+    validations:
+      required: true
+  - type: textarea
+    id: criterio-de-pronto
+    attributes:
+      label: Critério de pronto
+      description: Lista de verificações que mostram que a tarefa terminou.
+      placeholder: |
+        - [ ] Manual atualizado.
+        - [ ] Bateria de testes verde.
+    validations:
+      required: true
+  - type: textarea
+    id: origem
+    attributes:
+      label: Origem
+      description: Issue, PR ou decisão que motivou a tarefa. Deixar vazio se não houver.
+      placeholder: "Exemplo: organizacao/repositorio#7"
+    validations:
+      required: false
