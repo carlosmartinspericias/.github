@@ -13,6 +13,16 @@
 
 -
 
+## Publicação
+<!-- Ordem e dependências da publicação, migração de dados, como voltar atrás e aviso à equipe. Um fato por linha. "Não se aplica" quando não houver publicação. -->
+
+-
+
+## Plano
+<!-- Link da especificação ou da etapa do plano que este PR cumpre. "Sem plano" quando não houver. -->
+
+-
+
 ## Documentação mudada
 <!-- Arquivos de documentação alterados neste PR, um por linha, com o que mudou. Se nenhum: "Nenhuma" e o motivo. -->
 
