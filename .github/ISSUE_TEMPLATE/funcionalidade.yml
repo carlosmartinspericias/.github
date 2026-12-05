@@ -1,0 +1,42 @@
+name: Funcionalidade
+description: Pedir uma funcionalidade nova ou uma mudança.
+title: "Funcionalidade: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Preencher sem dado sensível: nome de pessoa, processo, e-mail ou link de repositório privado.
+  - type: textarea
+    id: objetivo
+    attributes:
+      label: Objetivo
+      description: O que a funcionalidade permite e por que é necessária.
+      placeholder: "Exemplo: permitir publicar a versão sem copiar arquivos à mão."
+    validations:
+      required: true
+  - type: input
+    id: especificacao
+    attributes:
+      label: Link da especificação
+      description: Endereço do documento que detalha o comportamento. Deixar vazio se não existir.
+      placeholder: "Exemplo: https://github.com/organizacao/repositorio/blob/main/especificacao.md"
+    validations:
+      required: false
+  - type: textarea
+    id: pronto
+    attributes:
+      label: Pronto quando
+      description: Lista de critérios verificáveis, um por linha.
+      placeholder: |
+        - [ ] O comando publica sem erro.
+        - [ ] O manual descreve o comando.
+    validations:
+      required: true
+  - type: textarea
+    id: alternativas
+    attributes:
+      label: Alternativas consideradas
+      description: Outras formas de resolver e o motivo de não serem a escolhida.
+      placeholder: "Exemplo: manter a cópia manual, descartada por gerar divergência."
+    validations:
+      required: false

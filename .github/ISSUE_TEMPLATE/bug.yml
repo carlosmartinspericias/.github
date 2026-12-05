@@ -1,0 +1,52 @@
+name: Defeito
+description: Relatar um comportamento errado.
+title: "Defeito: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Preencher sem dado sensível: nome de pessoa, processo, e-mail ou link de repositório privado.
+  - type: textarea
+    id: o-que-acontece
+    attributes:
+      label: O que acontece
+      description: Comportamento observado, em um fato por linha.
+      placeholder: "Exemplo: o comando de publicação termina com código 1 e não grava o arquivo."
+    validations:
+      required: true
+  - type: textarea
+    id: esperado
+    attributes:
+      label: Comportamento esperado
+      description: O que deveria acontecer.
+      placeholder: "Exemplo: o comando termina com código 0 e grava o arquivo."
+    validations:
+      required: true
+  - type: textarea
+    id: passos
+    attributes:
+      label: Passos para reproduzir
+      description: Lista numerada, do estado inicial até o defeito.
+      placeholder: |
+        1. Abrir a pasta do projeto.
+        2. Rodar o comando.
+        3. Ler a mensagem de erro.
+    validations:
+      required: true
+  - type: textarea
+    id: saida
+    attributes:
+      label: Saída real
+      description: Mensagem de erro ou saída do comando, copiada do terminal, sem dado sensível.
+      render: shell
+      placeholder: "Exemplo: erro: arquivo não encontrado"
+    validations:
+      required: false
+  - type: textarea
+    id: ambiente
+    attributes:
+      label: Ambiente
+      description: Sistema, versão e SHA em que o defeito aparece.
+      placeholder: "Exemplo: Windows 11, SHA abc1234."
+    validations:
+      required: false
